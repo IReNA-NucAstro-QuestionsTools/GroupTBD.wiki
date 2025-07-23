@@ -7,5 +7,5 @@ We are aiming to perform a sensitivity study for the i-process by using WinNet. 
 
 # Methods
 
-In general, we use the i-process simulation given in the example set of WinNet. In order to vary the reaction rate, we change the parameter $a_0$ of the target reaction listed in the $\texttt{Reaclib\_18\_9\_20}$ file, which can be found in $\texttt{./data}$
+In general, we use the i-process simulation given in the example set of WinNet. In order to vary the reaction rate, we change the parameter $a_0$ of the target reaction listed in the $\texttt{Reaclib}$ file, which can be found in $\texttt{./data}$
 
