@@ -1,6 +1,11 @@
 Welcome to the GroupTBD wiki!
 
 
-#Introduction
+# Introduction
 
 We are aiming to perform a sensitivity study for the i-process by using WinNet. Specifically, we are quantifying how the abundance varies for the i-process nucleosynthesis by varying the reaction rate.
+
+# Methods
+
+In general, we use the i-process simulation given in the example set of WinNet. In order to vary the reaction rate, we change the parameter $a_0$ of the target reaction listed in the $\texttt{raclib.par}$ file, which can be found in $\texttt{}$
+
