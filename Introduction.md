@@ -1,1 +1,0 @@
-We are aiming to perform a sensitivity study for i-process by using _WinNet_. Specifically, we are quantifying how the abundance varies for i-process nucleosynthesis by varying the reaction rate.
