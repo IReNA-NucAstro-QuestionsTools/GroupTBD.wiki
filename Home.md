@@ -11,4 +11,8 @@ In general, we use the i-process simulation given in the example set of WinNet. 
 
 # Results
 
+## $^{141}\mathrm{Ba(n, \gamma)}$ Reaction
+
 ![](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/Sens_Ba.png)
+
+## $^{139}\mathrm{Ba(n, \gamma)}$ Reaction
