@@ -24,13 +24,11 @@ The figure above represents the ratio of abundance ($Y_i$) for default to modifi
 
 ![Fig. 2](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/Plot2.png)
 
-When we decreased the $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate by a factor of 10 (light blue in above figure) and 100 (light red in above figure), we observed that the abundance ratio is greater than 1 for elements with low $z$ (between 10 to 15), and abundance ratio of all elements with $z$ greater than 15 are lower than 1. This suggests that the decrease in $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate causes a decrease in the abundances of all elements with $z$ above 15, and the elements around $z=57$ are most sensitive to this effect.    
-
-
-#![](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/Sensitivity_141Ba.png)
-#![](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/snapshots_135-140frames_141Ba.png)
+When we decreased the $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate by a factor of 10 (light blue in above figure) and 100 (light red in above figure), we observed that the abundance ratio is greater than 1 for elements with low $z$ (between 10 to 15), and abundance ratio of all elements with $z$ greater than 15 are lower than 1. This suggests that the decrease in $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate causes a decrease in the abundances of all elements with $z$ above 15, and the elements around $z=57$ are most sensitive to this effect.
 
 #animation placeholder
+<video src="[[https://user-images.githubusercontent.com/…/video.mp4](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/Yi_ratio_animation_realdata.mp4](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/raw/refs/heads/main/winnet_project/output/Yi_ratio_animation_realdata.mp4))" controls></video>    
+
 
 ## $^{139}\mathrm{Ba(n, \gamma)}$ Reaction
 
