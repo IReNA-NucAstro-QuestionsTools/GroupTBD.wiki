@@ -19,3 +19,5 @@ In general, we use the i-process simulation given in the example set of WinNet. 
 #animation placeholder
 
 ## $^{139}\mathrm{Ba(n, \gamma)}$ Reaction
+
+![](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/Sensitivity_139Ba.png)
