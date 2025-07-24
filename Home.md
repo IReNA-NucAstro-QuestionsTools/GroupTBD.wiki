@@ -11,4 +11,5 @@ In general, we use the i-process simulation given in the example set of WinNet. 
 
 # Results
 
+![](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/Sen_Ba.png)
 ![](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/Yi_vs_z.gif)
