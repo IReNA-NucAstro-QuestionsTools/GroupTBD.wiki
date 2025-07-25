@@ -8,7 +8,7 @@ We used $\texttt{WinNet}$ to perform the network calculations, which, by default
 
 ![](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/Yi_ratio_animation_realdata.gif)
 
-Furthermore, we modified the REACLIB rate for the $^{139}\mathrm{Ba}(n,\gamma)$ reaction by adopting the experimentally extracted lower and upper limits (as shown in the following figure) reported by A. Spyrou et al. We directly extracted these bounds from their paper and computed the inverse $^{140}\mathrm{Ba}(\gamma,n)$ rate using detailed‐balance relations and partition functions provided by TALYS. We then formatted both the forward and inverse rates for WinNet and incorporated them, alongside the default JINA REACLIB rate (based on NON‑SMOKER calculations by [5]), into our simulations for comparison.
+Furthermore, we modified the REACLIB rate for the $^{139}\mathrm{Ba}(n,\gamma)$ reaction by adopting the experimentally extracted lower and upper limits (as shown in the following figure) reported by A. Spyrou et al. We directly extracted these bounds from their paper and computed the inverse $^{140}\mathrm{Ba}(\gamma,n)$ rate using detailed‐balance relations and partition functions provided by TALYS [5]. We then formatted both the forward and inverse rates for WinNet and incorporated them, alongside the default JINA REACLIB rate (based on NON‑SMOKER calculations by [6]), into our simulations for comparison.
 
 ![](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/Experimental_139Ba_ng_rates.png)
 
@@ -48,4 +48,6 @@ We performed a nuclear reaction network calculation in $\texttt{WinNet}$ to stud
 
 [4] Richard H. Cyburt et al., _ApJS_ 189, 240 (2010).
 
-[5] T. Rauscher & F. Thielemann, _Atomic Data and Nuclear Data Tables_ 75, 1-351 (2000).
+[5] A. Koning et al., _Eur. Phys. J. A_ 59, 131 (2023).
+
+[6] T. Rauscher & F. Thielemann, _Atomic Data and Nuclear Data Tables_ 75, 1-351 (2000).
