@@ -1,6 +1,6 @@
 # Introduction
 
-Elements heavier than Fe can not be created by nuclear fusion, and neutron capture mechanisms are responsible for the creation of those elements. To explain the abundance patterns observed in Carbon Enhanced Metal Poor (CEMP) stars and Rapidly Accreting White Dwarfs (RAWDs), which can not be explained by rapid (r-) or slow (s-) neutron capture process, an intermediate neutron capture process (called i-process) has been proposed. The sensitivity study performed by P.A. Denissenkov (in Ref[1]) suggests that the rate of $^{141}\mathrm{Ba(n, \gamma)}$ reaction affects the abundance of a tracer element Pr. We performed a nuclear reaction network calculation in $\texttt{WinNet}$[2] to reproduce the results from the sensitivity study.
+Elements heavier than Fe can not be created by nuclear fusion, and neutron capture mechanisms are responsible for the creation of those elements. To explain the abundance patterns observed in Carbon Enhanced Metal Poor (CEMP) stars and Rapidly Accreting White Dwarfs (RAWDs), which can not be explained by rapid (r-) or slow (s-) neutron capture process, an intermediate neutron capture process (called i-process) has been proposed. The sensitivity study performed by P.A. Denissenkov et al. (in Ref[1]) suggests that the rate of $^{141}\mathrm{Ba(n, \gamma)}$ reaction affects the abundance of a tracer element Pr. We performed a nuclear reaction network calculation in $\texttt{WinNet}$[2] to reproduce the results from the sensitivity study.
 
 # Methods
 
@@ -22,7 +22,9 @@ The figure above represents the ratio of abundance ($Y_i$) for modified $^{141}\
 
 When we decreased the $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate by a factor of 10 (light blue in above figure) and 100 (light red in above figure), we observed that the abundance ratio is greater than 1 for elements with low $z$ (between 10 to 15), and abundance ratio of all elements with $z$ greater than 15 are lower than 1. This suggests that the decrease in $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate causes a decrease in the abundances of all elements with $z$ above 15, and the elements around $z=57$ are most sensitive to this effect.
 
-#animation placeholder
+# Conclusion
+
+We performed a nuclear reaction network calculation in $\texttt{WinNet}$ to study the sensitivity of the $^{141}\mathrm{Ba(n, \gamma)}$ reaction on the abundance of i-process tracer elements. We report that the rate of $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate affects the elemental abundances around z = 60, which aligns with the sensitivity study by P. A. Denissenkov et al., which reports that this reaction impacts the abundance of praseodymium (z = 59). An experimental constraint on this reaction will be useful in reducing the uncertainties in predicted abundances of i-process tracer elements and understanding how heavier elements are synthesized in CEMP stars and RAWDs.
 
 
 
