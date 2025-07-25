@@ -1,10 +1,10 @@
 # Introduction
 
-Elements heavier than Fe can not be created by nuclear fusion, and neutron capture mechanisms are responsible for the creation of those elements. To explain the abundance patterns observed in Carbon Enhanced Metal Poor (CEMP) stars and Rapidly Accreting White Dwarfs (RAWDs), which can not be explained by rapid (r-) or slow (s-) neutron capture process, an intermediate neutron capture process (called i-process) has been proposed. The sensitivity study performed by P.A. Denissenkov (in Ref[1]) suggests that the rate of $^{141}\mathrm{Ba(n, \gamma)}$ reaction affects the abundance of a tracer element Pr. We performed a nuclear reaction network calculation in winnet[2] to reproduce the results from the sensitivity study.
+Elements heavier than Fe can not be created by nuclear fusion, and neutron capture mechanisms are responsible for the creation of those elements. To explain the abundance patterns observed in Carbon Enhanced Metal Poor (CEMP) stars and Rapidly Accreting White Dwarfs (RAWDs), which can not be explained by rapid (r-) or slow (s-) neutron capture process, an intermediate neutron capture process (called i-process) has been proposed. The sensitivity study performed by P.A. Denissenkov (in Ref[1]) suggests that the rate of $^{141}\mathrm{Ba(n, \gamma)}$ reaction affects the abundance of a tracer element Pr. We performed a nuclear reaction network calculation in _WinNet_[2] to reproduce the results from the sensitivity study.
 
 # Methods
 
-We used winnet to perform the network calculations, which, by default, imports reaction rates from a comprehensive library of nuclear reaction rates called REACLIB[3]. The trajectory mode was set to static in winnet, X(H) values and temperature were set to 20% and 0.2 GK, respectively. These values provided a neutron density of ~10^15 /cm3. After setting these parameters, we first performed the calculation using an i-process parameter file provided as an example in winnet with default rates in REACLIB. Then we modified the parameter values in REACLIB such that the reaction rate for 141Ba(n,g) increased by a factor of 10 and 100 and decreased by a factor of 10 and 100. We extracted the ratios of modified reaction rate to the default rates. An example of this is shown in the animation below, where on the left panel we have plotted the ratio of abundance ($Y_i$) for $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate increased by a factor of 100 to default REACLIB rates versus atomic number ($z$), and the right panel shows the abundance ratios with the rate decreased by a factor of 100.
+We used _WinNet_ to perform the network calculations, which, by default, imports reaction rates from a comprehensive library of nuclear reaction rates called REACLIB[3]. The trajectory mode was set to static in _WinNet_, X(H) values and temperature were set to 20% and 0.2 GK, respectively. These values provided a neutron density of ~10^15 /cm3. After setting these parameters, we first performed the calculation using an i-process parameter file provided as an example in _WinNet_ with default rates in REACLIB. Then we modified the parameter values in REACLIB such that the reaction rate for 141Ba(n,g) increased by a factor of 10 and 100 and decreased by a factor of 10 and 100. We extracted the ratios of modified reaction rate to the default rates. An example of this is shown in the animation below, where on the left panel we have plotted the ratio of abundance ($Y_i$) for $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate increased by a factor of 100 to default REACLIB rates versus atomic number ($z$), and the right panel shows the abundance ratios with the rate decreased by a factor of 100.
 
 ![](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/Yi_ratio_animation_realdata.gif)
 
@@ -29,3 +29,11 @@ When we decreased the $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate by a factor o
 ## $^{139}\mathrm{Ba(n, \gamma)}$ Reaction
 
 ![](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/Sensitivity_139Ba.png)
+
+# Reference
+[1] P.A. Denissenkov, F. Herwig, P.G. and H. Schatz, MNRAS 503, 3913–3925 (2021).
+[2] M. Reichert et al., ApJS 268, 66,(2023)
+[3] Richard H. Cyburt et al., ApJS 189, 240 (2010).
+
+
+[Cyburt et al. 2010](https://ui.adsabs.harvard.edu/abs/2010ApJS..189..240C)
