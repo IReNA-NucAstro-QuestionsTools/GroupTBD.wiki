@@ -37,6 +37,3 @@ When we decreased the $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate by a factor o
 [2] M. Reichert et al., ApJS 268, 66,(2023).
 
 [3] Richard H. Cyburt et al., ApJS 189, 240 (2010).
-
-
-[Cyburt et al. 2010](https://ui.adsabs.harvard.edu/abs/2010ApJS..189..240C)
