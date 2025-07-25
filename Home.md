@@ -26,7 +26,7 @@ When we decreased the $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate by a factor o
 
 We performed a nuclear reaction network calculation in $\texttt{WinNet}$ to study the sensitivity of the $^{141}\mathrm{Ba(n, \gamma)}$ reaction on the abundance of i-process tracer elements. We report that the rate of $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate affects the elemental abundances around z = 60, which aligns with the sensitivity study by P. A. Denissenkov et al., which reports that this reaction impacts the abundance of praseodymium (z = 59). An experimental constraint on this reaction will be useful in reducing the uncertainties in predicted abundances of i-process tracer elements and understanding how heavier elements are synthesized in CEMP stars and RAWDs.
 
-
+# 
 
 ## $^{139}\mathrm{Ba(n, \gamma)}$ Reaction
 
