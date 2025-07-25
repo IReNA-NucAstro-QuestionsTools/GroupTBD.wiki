@@ -14,7 +14,7 @@ Furthermore, we modified the REACLIB rate for the $^{139}\mathrm{Ba}(n,\gamma)$ 
 
 # Results
 
-## 141Ba neutron-captured Reaction
+## 141Ba neutron-capture Reaction
 
 
 ![Fig. 1](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/Plot1.png)
@@ -26,7 +26,7 @@ The figure above represents the ratio of abundance ($Y_i$) for modified $^{141}\
 
 When we decreased the $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate by a factor of 10 (light blue in above figure) and 100 (light red in above figure), we observed that the abundance ratio is greater than 1 for elements with low $z$ (between 10 to 15), and abundance ratio of all elements with $z$ greater than 15 are lower than 1. This suggests that the decrease in $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate causes a decrease in the abundances of all elements with $z$ above 15, and the elements around $z=57$ are most sensitive to this effect.
 
-## 139Ba neutron-captured Reaction
+## 139Ba neutron-capture Reaction
 
 ![](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/Sensitivity_139Ba.png)
 
