@@ -1,16 +1,12 @@
 # Introduction
 
-We are aiming to perform a sensitivity study for the i-process by using WinNet. Specifically, we are quantifying how the abundance varies for the i-process nucleosynthesis by varying the reaction rate.
+Elements heavier than Fe can not be created by nuclear fusion, and neutron capture mechanisms are responsible for the creation of those elements. To explain the abundance patterns observed in Carbon Enhanced Metal Poor (CEMP) stars and Rapidly Accreting White Dwarfs (RAWDs), which can not be explained by rapid (r-) or slow (s-) neutron capture process, an intermediate neutron capture process (called i-process) has been proposed. The sensitivity study performed by P.A. Denissenkov (in Ref[1]) suggests that the rate of $^{141}\mathrm{Ba(n, \gamma)}$ reaction affects the abundance of a tracer element Pr. We performed a nuclear reaction network calculation in winnet[2] to reproduce the results from the sensitivity study.
 
 # Methods
 
-In general, we use the parameters of i-process given in _WinNet_, '_Example_process_dardelet_dec.par_,' to simulate the reaction. In order to vary the reaction rate, we change the parameter $a_0$ of the target reaction listed in the $\texttt{Reaclib}$ file, which can be found in folder $\texttt{./data}$ .
+We used winnet to perform the network calculations, which, by default, imports reaction rates from a comprehensive library of nuclear reaction rates called REACLIB[3]. The trajectory mode was set to static in winnet, X(H) values and temperature were set to 20% and 0.2 GK, respectively. These values provided a neutron density of ~10^15 /cm3. After setting these parameters, we first performed the calculation using an i-process parameter file provided as an example in winnet with default rates in REACLIB. Then we modified the parameter values in REACLIB such that the reaction rate for 141Ba(n,g) increased by a factor of 10 and 100 and decreased by a factor of 10 and 100. We extracted the ratios of modified reaction rate to the default rates. An example of this is shown in an animation below, where on the left panel we have plotted the abundance ratios for different elements with the rate increased by a factor of 100, and the right panel shows the abundance ratios with the rate decreased by a factor of 100.
 
-For the $^{141}\mathrm{Ba(n ,\gamma)}$ reaction, since there is no experimental data, we tuned the reaction rate $a_0$ by $10$, $100$, $\frac{1}{10}$, and $\frac{1}{100}$.
-
-For the $^{139}\mathrm{Ba(n, \gamma)}$ reaction, we use the upper and lower bounds of the reaction rate provided from Spyrou et al. (2024).
-
-
+![](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/Yi_ratio_animation_realdata.gif)
 
 # Results
 
@@ -27,7 +23,7 @@ The figure above represents the ratio of abundance ($Y_i$) for default to modifi
 When we decreased the $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate by a factor of 10 (light blue in above figure) and 100 (light red in above figure), we observed that the abundance ratio is greater than 1 for elements with low $z$ (between 10 to 15), and abundance ratio of all elements with $z$ greater than 15 are lower than 1. This suggests that the decrease in $^{141}\mathrm{Ba(n, \gamma)}$ reaction rate causes a decrease in the abundances of all elements with $z$ above 15, and the elements around $z=57$ are most sensitive to this effect.
 
 #animation placeholder
-![](https://github.com/IReNA-NucAstro-QuestionsTools/GroupTBD/blob/main/winnet_project/output/Yi_ratio_animation_realdata.gif)
+
 
 
 ## $^{139}\mathrm{Ba(n, \gamma)}$ Reaction
